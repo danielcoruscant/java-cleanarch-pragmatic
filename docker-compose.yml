@@ -9,18 +9,6 @@ services:
       MONGO_INITDB_ROOT_USERNAME: root
       MONGO_INITDB_ROOT_PASSWORD: example
 
-  mysql:
-    image: mysql:latest
-    environment:
-      - MYSQL_ROOT_PASSWORD=example
-      - MYSQL_DATABASE=command
-    networks:
-      - net-backend
-    ports:
-      - 3306:3306
-    expose:
-      - "3306"
-
 networks:
   net-backend:
     driver: bridge
